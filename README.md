@@ -1,6 +1,6 @@
 # Pixel Xmas
 
-Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser. Step into a miniature voxel forest, shift the mood from crisp winter daylight to glowing midnight snowfall, and unwrap a mystery gift beneath the tree for a surprise light show.
+Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser. 
 
 ## Previews
 
