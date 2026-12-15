@@ -1,6 +1,6 @@
 # Pixel Xmas
 
-Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser with TypeScript, Three.js, and Vite. Step into a miniature voxel forest, shift the mood from crisp winter daylight to glowing midnight snowfall, and unwrap a mystery gift beneath the tree for a surprise light show.
+Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser. Step into a miniature voxel forest, shift the mood from crisp winter daylight to glowing midnight snowfall, and unwrap a mystery gift beneath the tree for a surprise light show.
 
 ## Previews
 
@@ -65,6 +65,6 @@ npm run dev
 
 ## Contributing & Iterations
 
-Pixel-xmas plays around with the holiday season theme, and the repo is wide open if you want to take it somewhere else. You might decide to build out something entirely different—perhaps an entire voxel village. Remain curious enough to see your imagination come to life.
+Pixel-xmas plays around with the holiday season theme, and the repo is wide open if you want to take it somewhere else. You might decide to build out something entirely different perhaps an entire voxel village. Remain curious enough to see your imagination come to life.
 
 _~ KEEP BUILDING_
