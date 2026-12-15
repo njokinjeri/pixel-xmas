@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pixel Xmas</title>
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+  </head>
+  <body>
+    <div class="hud">
+      <div class="brand">
+        <h1>Pixel Xmas<span>.</span></h1>
+      </div>
+
+      <div class="ui-panel" id="uiPanel" aria-label="World Controls">
+        <div class="theme-cards" id="themeCards">
+          <button
+            type="button"
+            class="theme-card active"
+            data-theme="PURPLE_PINK"
+            style="--accent: #aa55ee; --swatch-bg: linear-gradient(135deg, #aa55ee, #ffbbdd)"
+          >
+            <div class="cube-swatch"></div>
+            <div class="label">Purple</div>
+          </button>
+          <button
+            type="button"
+            class="theme-card"
+            data-theme="CLASSIC"
+            style="--accent: #e8c77a; --swatch-bg: linear-gradient(135deg, #123c20, #a52628)"
+          >
+            <div class="cube-swatch"></div>
+            <div class="label">Classic</div>
+          </button>
+          <button
+            type="button"
+            class="theme-card"
+            data-theme="ICE"
+            style="--accent: #88ccff; --swatch-bg: linear-gradient(135deg, #002244, #88ccff)"
+          >
+            <div class="cube-swatch"></div>
+            <div class="label">Ice</div>
+          </button>
+        </div>
+
+        <div class="rail-divider"></div>
+
+        <div class="icon-row">
+          <button type="button" class="icon-btn" id="camBtn" title="Toggle View">
+            <svg viewBox="0 0 16 16">
+              <path
+                d="M1 4h3l1-2h6l1 2h3v9H1V4zm7 2a3 3 0 100 6 3 3 0 000-6zm0 1.5a1.5 1.5 0 110 3 1.5 1.5 0 010-3z"
+              />
+            </svg>
+            <span class="sub">View</span>
+          </button>
+          <button type="button" class="icon-btn active" id="modeBtn" title="Toggle Day/Night">
+            <svg id="modeIcon" viewBox="0 0 16 16">
+              <circle cx="8" cy="8" r="3" />
+              <path
+                d="M7 1h2v2H7V1zm0 12h2v2H7v-2zM1 7h2v2H1V7zm12 0h2v2h-2V7zM3 3l1.4 1.4-1.4 1.4L1.6 4.4 3 3zm8 8l1.4 1.4-1.4 1.4-1.4-1.4L11 11zM3 13l1.4-1.4 1.4 1.4L4.4 14.4 3 13zm8-8l1.4-1.4 1.4 1.4-1.4 1.4L11 5z"
+              />
+            </svg>
+            <span class="sub">Day</span>
+          </button>
+          <button type="button" class="icon-btn active" id="snowBtn" title="Cycle Snow">
+            <svg id="snowIcon" viewBox="0 0 16 16">
+              <path
+                d="M8 1v14M1 8h14M3 3l10 10M13 3L3 13M8 1l-1.5 2M8 1l1.5 2M8 15l-1.5-2M8 15l1.5-2M1 8l2-1.5M1 8l2 1.5M15 8l-2-1.5M15 8l-2 1.5"
+                stroke="currentColor"
+                fill="none"
+                stroke-width="1.5"
+                stroke-linecap="square"
+              />
+            </svg>
+            <span class="sub">Snow</span>
+          </button>
+          <button type="button" class="icon-btn active" id="lightsBtn" title="Toggle Lights">
+            <svg id="lightsIcon" viewBox="0 0 16 16">
+              <path d="M8 1a4 4 0 00-2 7.5V10h4V8.5A4 4 0 008 1zm-2 10h4v1H6v-1zm1 2h2v1H7v-1z" />
+            </svg>
+            <span class="sub">Lights</span>
+          </button>
+          <button type="button" class="icon-btn" id="infoBtn" title="Guide & Controls">
+            <svg viewBox="0 0 16 16">
+              <path d="M6 3h4v1h1v3h-1v1H9v2H7V7h2V5H7v1H5V4h1V3zm1 9h2v2H7v-2z" />
+            </svg>
+            <span class="sub">Info</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="toast" id="toast"></div>
+
+      <div class="pkg-modal" id="pkgModal">
+        <div class="pkg-box">
+          <div class="pkg-title">PACKAGE FOR YOU?</div>
+          <div class="pkg-actions">
+            <button type="button" class="pkg-btn naughty" id="naughtyBtn">NAUGHTY</button>
+            <button type="button" class="pkg-btn nice" id="niceBtn">NICE</button>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="info-modal"
+        id="infoModal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="infoTitle"
+      >
+        <div class="info-box">
+          <div class="info-header">
+            <div class="info-title" id="infoTitle">PIXEL XMAS GUIDE</div>
+          </div>
+          <ul class="info-list">
+            <li>
+              <strong>Controls:</strong> Drag to orbit, scroll to zoom, toggle Day/Night, Snow,
+              Lights, or View.
+            </li>
+            <li><strong>Themes:</strong> Switch between Purple, Classic, and Ice.</li>
+            <li>
+              <strong>Secret Gift:</strong> Click the wrapped package by the tree for a Naughty or
+              Nice surprise.
+            </li>
+          </ul>
+          <div class="info-footer">
+            <button type="button" class="info-close-btn" id="infoCloseBtn">GOT IT</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="note-overlay" id="noteOverlay">
+        You've been nice.<br />Here's a little Christmas magic.
+        <div class="hint">Click to continue</div>
+      </div>
+
+      <div class="hint-bar">
+        <strong>Drag</strong> to orbit <span class="hint-flake">❄</span> <strong>Scroll</strong> to
+        zoom <span class="hint-flake">❄</span> <strong>Click</strong> the package
+      </div>
+    </div>
+
+    <button
+      type="button"
+      class="ui-toggle"
+      id="uiToggle"
+      aria-label="Toggle Controls"
+      aria-expanded="false"
+    >
+      ☰
+    </button>
+    <div class="flash" id="flash"></div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
