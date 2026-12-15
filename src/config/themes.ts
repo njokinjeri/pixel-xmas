@@ -10,7 +10,7 @@ export const THEMES: Record<ThemeId, ThemeConfig> = {
     day: {
       bg: 0x7a7288,
       fog: 0x7a7288,
-      hemi: 1.3,
+      hemi: 0.5,
       moon: 1.1,
       moonColor: 0xffeeff,
       hemiSky: 0xeeddff,
