@@ -1,6 +1,6 @@
 # Pixel Xmas
 
-Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser. 
+Pixel Xmas is a cozy, interactive 3D holiday snowglobe built for the browser.
 
 ## Previews
 
@@ -58,7 +58,7 @@ pixel-xmas/
 
 ## Getting Started
 
-```
+```bash
 npm install
 npm run dev
 ```
